@@ -20,7 +20,7 @@ Pip
 
 ## Установка и запуск
 
-`git clone https://github.com/Liberty-in/PresentationAssistant1.git
+```git clone https://github.com/Liberty-in/PresentationAssistant1.git
 
 cd PresentationAssistant1
 
@@ -28,8 +28,7 @@ pip install -r requirements.txt
 
 streamlit run .\webst.py
 
-python server.py
-`
+python server.py```
 ---
 
 ## Основные возможности
